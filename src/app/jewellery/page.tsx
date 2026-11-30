@@ -98,7 +98,7 @@ export default function JewelleryHome() {
             href="/jewellery/customise"
             eyebrow="Bespoke"
             title="Design Your Own"
-            blurb={`Send us a photograph of what you want made. We call you back within two working days. The design fee is ${formatFee()}, and you can settle it online the moment the brief is agreed.`}
+            blurb={`Send us a photograph of what you want made. We call you back within two working days. The design fee starts at ${formatFee()} and is payable upfront; you can settle it online the moment your brief is sent.`}
             publicId={DOOR_COMMISSION.publicId}
             cta="Start a commission"
           />

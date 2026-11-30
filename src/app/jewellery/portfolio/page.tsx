@@ -120,8 +120,9 @@ export default function PortfolioPage() {
           </h2>
           <p className="mx-auto mt-4 max-w-md font-sans text-[13px] leading-relaxed text-bone/55">
             A photograph of anything — a piece you saw, a piece you inherited, a
-            sketch on paper. The design fee is {formatFee()}, and you can settle
-            it online as soon as we have agreed what is being made.
+            sketch on paper. The design fee starts at {formatFee()} and is
+            payable upfront; you can settle it online the moment your brief is
+            sent.
           </p>
           <div className="mt-8 flex justify-center">
             <Link href="/jewellery/customise" className="btn-light">

@@ -86,13 +86,18 @@ export default function CustomisePage() {
                   commission enquiry turns into an argument later. */}
               <div className="mt-10 rounded-xl border border-gold/30 bg-bone-warm p-6">
                 <p className="label text-gold">The design fee</p>
-                <p className="display mt-2 text-[32px] text-ink">{formatFee()}</p>
+                <p className="display mt-2 text-[32px] text-ink">
+                  <span className="font-sans text-[13px] tracking-wide text-ink-mute">
+                    Starts at
+                  </span>{" "}
+                  {formatFee()}
+                </p>
                 <p className="mt-3 font-sans text-[13px] leading-relaxed text-ink-mute">
                   Covers CAD modelling, three rendered views and one round of
-                  revisions. It is adjusted against your final invoice if you go
-                  ahead — and it is <strong className="text-ink">not</strong>{" "}
-                  payable now. Send the brief first; we will call you and agree
-                  what is being made.
+                  revisions. It is payable upfront right away, and if your design
+                  is finalised for production, this amount will be adjusted
+                  against your final product invoice. Send the brief first; we
+                  will call you and agree what is being made.
                 </p>
                 {paymentsReady && (
                   <p className="mt-3 flex gap-2.5 border-t border-gold/25 pt-3 font-sans text-[13px] leading-relaxed text-ink-mute">
@@ -101,10 +106,10 @@ export default function CustomisePage() {
                       strokeWidth={1.5}
                     />
                     <span>
-                      When it is time, you pay it here by UPI, card, netbanking
-                      or wallet — the link appears the moment your brief is sent,
-                      and again at the bottom of this page if you would rather
-                      come back to it.
+                      You pay it here by UPI, card, netbanking or wallet — the
+                      link appears the moment your brief is sent, and again at
+                      the bottom of this page if you would rather come back to
+                      it.
                     </span>
                   </p>
                 )}

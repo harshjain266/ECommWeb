@@ -135,17 +135,16 @@ export function CommissionForm({
           {done.message}
         </p>
 
-        {/* The fee, offered rather than demanded. The page has just promised
-            that nothing is charged before a conversation, so paying now has
-            to read as the shortcut it is — not as a toll gate. */}
+        {/* The fee is payable upfront, so this is where it is asked for --
+            with the reference already in hand, and the call still coming. */}
         {paymentsReady && (
           <div className="mt-8 border-t border-ink/10 pt-7 text-left">
-            <p className="label text-gold">Want the bench to start sooner?</p>
+            <p className="label text-gold">Settle the design fee</p>
             <p className="mt-3 font-sans text-[13px] leading-relaxed text-ink-mute">
-              If you already know what you want made, you can settle the{" "}
-              {formatFee()} design fee now and we will begin modelling before we
-              call. It comes off your final invoice either way, and you are not
-              committed to ordering the piece.
+              The design fee starts at {formatFee()} and is payable upfront.{" "}
+              Settle it here and the bench begins modelling. If your design is
+              finalised for production, it is adjusted against your final product
+              invoice, and you are not committed to ordering the piece.
             </p>
             <div className="mt-5">
               <DesignFeeCheckout
@@ -153,7 +152,7 @@ export function CommissionForm({
               />
             </div>
             <p className="mt-4 text-center font-sans text-[12px] text-ink-mute">
-              Or do nothing at all — we will call you within two working days.
+              We will call you within two working days either way.
             </p>
           </div>
         )}
@@ -316,9 +315,9 @@ export function CommissionForm({
       </button>
 
       <p className="text-center font-sans text-[12px] leading-relaxed text-ink-mute">
-        Sending this costs nothing, and nothing is charged now. The {formatFee()}{" "}
-        design fee is settled once the brief is agreed — on the call, or online
-        the moment you send this, whichever you prefer.
+        Sending this costs nothing. The design fee starts at {formatFee()} and is{" "}
+        payable upfront — the link reaches you the moment your brief is sent,
+        and we call you to agree what is being made.
       </p>
     </form>
   );

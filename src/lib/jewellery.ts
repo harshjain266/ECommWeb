@@ -67,13 +67,6 @@ export type Piece = {
 export const PORTFOLIO: Piece[] = [
   // ---- rings ----
   {
-    id: "lion-ring",
-    publicId: "Gemini_Generated_Image_jnbxiljnbxiljnbx_tkx9ap",
-    title: "Twin lions",
-    alt: "Gold ring crowned with twin lion heads, on a velvet stand",
-    category: "Rings",
-  },
-  {
     id: "tiger-ring",
     publicId: "Gemini_Generated_Image_h04p1jh04p1jh04p_jxusxc",
     title: "Tiger head",
@@ -101,13 +94,6 @@ export const PORTFOLIO: Piece[] = [
     alt: "Silver ring sculpted as a hooded skull",
     category: "Rings",
     shape: "portrait",
-  },
-  {
-    id: "panther-wrap",
-    publicId: "Gemini_Generated_Image_7145l37145l37145_cnpf8w",
-    title: "Panther wrap",
-    alt: "Gold panther ring that coils twice around the finger",
-    category: "Rings",
   },
   {
     id: "crown-solitaire",
@@ -239,10 +225,10 @@ export const PORTFOLIO: Piece[] = [
     category: "Pendants",
   },
   {
-    id: "calligraphy-medallion",
+    id: "celtic-knot-medallion",
     publicId: "Gemini_Generated_Image_jodnxujodnxujodn_lupgab",
-    title: "The calligraphic medallion",
-    alt: "Openwork calligraphic medallion in gold, ringed with green stones",
+    title: "The Celtic knot",
+    alt: "Openwork Celtic knot medallion in gold, ringed with green stones",
     category: "Pendants",
   },
   {
@@ -253,9 +239,9 @@ export const PORTFOLIO: Piece[] = [
     category: "Pendants",
   },
   {
-    id: "roman-tag",
+    id: "cat-pendant",
     publicId: "Gemini_Generated_Image_3n5p8r3n5p8r3n5p_fhrvxc",
-    title: "Roman numerals",
+    title: "The cat pendant",
     alt: "Gold tag pendant with Roman numerals framing two sculpted cat heads",
     category: "Pendants",
     shape: "wide",
@@ -268,10 +254,10 @@ export const PORTFOLIO: Piece[] = [
     category: "Pendants",
   },
   {
-    id: "lakshmi-haar",
+    id: "radha-krishna-haar",
     publicId: "Gemini_Generated_Image_od7t71od7t71od7t_k9hwm7",
-    title: "Lakshmi on pearls",
-    alt: "Gold Lakshmi pendant hung on three strands of seed pearls",
+    title: "Radha Krishna on pearls",
+    alt: "Gold Radha Krishna pendant hung on three strands of seed pearls",
     category: "Pendants",
   },
   {
@@ -337,6 +323,13 @@ export const PORTFOLIO: Piece[] = [
     publicId: "Gemini_Generated_Image_dcck8edcck8edcck_vxyqoa",
     title: "The open cuff",
     alt: "Silver cuff with ornate repoussé finials at either end",
+    category: "Bracelets",
+  },
+  {
+    id: "lion-bracelet",
+    publicId: "Gemini_Generated_Image_jnbxiljnbxiljnbx_tkx9ap",
+    title: "Twin lions",
+    alt: "Gold bracelet crowned with twin lion heads, on a velvet stand",
     category: "Bracelets",
   },
   {
@@ -410,17 +403,17 @@ export const PORTFOLIO: Piece[] = [
     shape: "wide",
   },
   {
-    id: "buddha-cufflink",
+    id: "shiva-cufflink",
     publicId: "Gemini_Generated_Image_qgotilqgotilqgot_nfvqmq",
-    title: "Buddha cufflink",
-    alt: "Gold Buddha cufflink fastened at a white shirt cuff",
+    title: "Shiva cufflink",
+    alt: "Gold Shiva cufflink fastened at a white shirt cuff",
     category: "Brooches & cufflinks",
   },
   {
-    id: "deity-cufflinks",
+    id: "ram-lala-cufflinks",
     publicId: "Gemini_Generated_Image_1z1mkw1z1mkw1z1m_fyrlcv",
-    title: "Deity cufflinks",
-    alt: "A pair of gold cufflinks struck with a deity in relief, in their box",
+    title: "Ram Lala cufflinks",
+    alt: "A pair of gold Ram Lala cufflinks struck in relief, in their box",
     category: "Brooches & cufflinks",
   },
 
@@ -433,10 +426,10 @@ export const PORTFOLIO: Piece[] = [
     category: "Sculpture",
   },
   {
-    id: "lakshmi-sculpture",
+    id: "varahi-sculpture",
     publicId: "Gemini_Generated_Image_m0f5mjm0f5mjm0f5_dktn6i",
-    title: "Lakshmi",
-    alt: "Silver seated Lakshmi on a stepped base",
+    title: "Varahi Mata",
+    alt: "Silver seated Varahi Mata on a stepped base",
     category: "Sculpture",
   },
   {
@@ -447,10 +440,10 @@ export const PORTFOLIO: Piece[] = [
     category: "Sculpture",
   },
   {
-    id: "bronze-hunter",
+    id: "saint-george",
     publicId: "Gemini_Generated_Image_ns4z1vns4z1vns4z_dq7vbq",
-    title: "The hunter",
-    alt: "Bronze figure of a hunter standing on a signed plinth",
+    title: "Saint George",
+    alt: "Bronze figure of Saint George standing on a signed plinth",
     category: "Sculpture",
     shape: "portrait",
   },
@@ -498,7 +491,7 @@ export const RING_SHOWCASE = pieces(
   "portrait-pendant",
   "ram-ring",
   "peacock-bib",
-  "panther-wrap",
+  "lynx-wrap",
 );
 
 /** The two doors out of the landing page. */
@@ -511,13 +504,13 @@ export const MARQUEE_TOP = pieces(
   "cuban-link",
   "leaf-set",
   "sapphire-stack",
-  "calligraphy-medallion",
+  "celtic-knot-medallion",
   "woven-bangle",
   "greek-signet",
-  "lakshmi-haar",
+  "radha-krishna-haar",
   "pave-tennis",
   "the-pair",
-  "deity-cufflinks",
+  "ram-lala-cufflinks",
   "wing-pendant",
 );
 
@@ -528,7 +521,7 @@ export const MARQUEE_BOTTOM = pieces(
   "boy-charm",
   "ornate-cuff",
   "vine-solitaire",
-  "roman-tag",
+  "cat-pendant",
   "charm-snake",
   "rose-oval-set",
   "flat-signet",
@@ -582,7 +575,7 @@ export const PROCESS: Step[] = [
   {
     n: "03",
     title: "The design fee",
-    body: `Once the brief is settled, the ${formatFee()} design fee is payable and the bench starts. It covers the CAD modelling and three rendered views of your piece, plus one round of revisions. It is adjusted against the final invoice if you go ahead.`,
+    body: `The design fee starts at ${formatFee()} and is payable upfront; once it is settled the bench starts. It covers the CAD modelling and three rendered views of your piece, plus one round of revisions. If your design is finalised for production, it is adjusted against your final product invoice.`,
   },
   {
     n: "04",
@@ -600,12 +593,12 @@ export type Faq = { q: string; a: string };
 
 export const COMMISSION_FAQS: Faq[] = [
   {
-    q: `What does the ${formatFee()} actually pay for?`,
-    a: "The design work: CAD modelling of your piece and three rendered views of it, plus one round of revisions after you have seen them. If you place the order, the fee comes off the final invoice. If you do not, the renders are yours to keep.",
+    q: "What does the design fee actually pay for?",
+    a: "The design work: CAD modelling of your piece and three rendered views of it, plus one round of revisions after you have seen them. If your design is finalised for production, the fee is adjusted against your final product invoice. If you do not go ahead, the renders are yours to keep.",
   },
   {
     q: "When do I pay it?",
-    a: "Whenever you like. Sending the brief costs nothing, and the ordinary route is that we call you, settle what is being made, and send a payment link afterwards. If you already know what you want, you can pay the fee the moment the brief is sent and the bench starts a day or two sooner.",
+    a: "Upfront. Sending the brief itself costs nothing, but the design fee is payable before the bench starts modelling — the payment link reaches you the moment your brief is sent. We call you within two working days to agree what is being made.",
   },
   {
     q: "How do I pay, and is it safe?",
